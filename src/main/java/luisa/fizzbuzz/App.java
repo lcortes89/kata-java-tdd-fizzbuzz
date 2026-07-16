@@ -1,4 +1,4 @@
-package com.fizzbuzz;
+package luisa.fizzbuzz;
 
 /**
  * Hello world!
